@@ -1,0 +1,96 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Map2_WildernessColorGrade
+  m_Shader: {fileID: 4800000, guid: 3ab143ebfc3f2844ca64391d8eb81fde, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BackgroundFogNoise:
+        m_Texture: {fileID: 11700000, guid: 118dfb9d08d484b49a4df481cda6a513, type: 2}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _GroundHeight:
+        m_Texture: {fileID: 2800000, guid: 273b9bb7cad70ea409ec75d84269c70a, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _GroundHeightTrail:
+        m_Texture: {fileID: 2800000, guid: 273b9bb7cad70ea409ec75d84269c70a, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SmokePWMap:
+        m_Texture: {fileID: 2800000, guid: ff411d85f0a27904b91a69441b9cd00d, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _BackEdgeFadeFullZ: 68
+    - _BackEdgeFadeStartZ: 42
+    - _BackgroundFogDensity: 0.34
+    - _BackgroundFogSpeed: 2.8
+    - _BackgroundMistScale: 0.015
+    - _ColdShadows: 0.93
+    - _DepthFogDensity: 0.172
+    - _DepthFogDistantStrength: 0.5
+    - _DepthFogStart: 6
+    - _DepthFogTrailClearance: 4.5
+    - _DistanceTint: 0.88
+    - _EnvironmentExposure: -1.25
+    - _MistBaseHeight: -0.2
+    - _MistTopHeight: 6.5
+    - _RavineFogDensity: 0.14
+    - _RiverEndFogDensity: 0.055
+    - _RiverEndFullNegX: -95
+    - _RiverEndFullZ: 145
+    - _RiverEndStartNegX: -22
+    - _RiverEndStartZ: 36
+    - _SmokeBackEdgeSolidZ: 50
+    - _SmokeBackEdgeStartZ: 37
+    - _SmokeLeftEdgeSolidX: -144
+    - _SmokeLeftEdgeStartX: -132
+    - _SmokeRightEdgeSolidX: 290
+    - _SmokeRightEdgeStartX: 278
+    - _SmokeScale: 0.024
+    - _SmokeSpeed: 1.15
+    - _SmokeTopHeight: 34
+    - _SmokeWallDensity: 0.72
+    - _SmokeWarpStrength: 5.5
+    - _Strength: 0.93
+    - _TrailExposure: 0.45
+    - _TrailFogReduction: 0.45
+    - _Vignette: 0.19
+    - _VolumetricFogDensity: 0
+    - _VolumetricFogHeight: 1.85
+    - _WindSpeed: 0.85
+    m_Colors:
+    - _BackgroundFogColor: {r: 0.23, g: 0.52, b: 0.69, a: 1}
+    - _DepthFogColor: {r: 0.025, g: 0.155, b: 0.255, a: 1}
+    - _DepthFogHorizonColor: {r: 0.038, g: 0.37, b: 0.53, a: 1}
+    - _GroundBounds: {r: -145, g: -12, b: 436, a: 62}
+    - _GroundHeightDecode: {r: -5, g: 35, b: 0, a: 0}
+    - _RavineFogColor: {r: 0.185, g: 0.515, b: 0.69, a: 1}
+    - _RiverEndFogColor: {r: 0.16, g: 0.46, b: 0.63, a: 1}
+    - _SmokeDarkColor: {r: 0.045, g: 0.195, b: 0.295, a: 1}
+    - _SmokeLitColor: {r: 0.25, g: 0.56, b: 0.7, a: 1}
+    - _SmokeMidColor: {r: 0.11, g: 0.345, b: 0.475, a: 1}
+    - _VolumetricFogColor: {r: 0.38, g: 0.5, b: 0.56, a: 1}
+    - _WindDirection: {r: 1, g: 0, b: 0, a: 0}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

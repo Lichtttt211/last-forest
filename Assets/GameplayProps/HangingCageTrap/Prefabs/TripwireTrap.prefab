@@ -1,0 +1,139 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &1253499276048731622
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 4dfaea73e6937974a9dbd325e2a48b3b, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 1.56
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 4dfaea73e6937974a9dbd325e2a48b3b, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 4dfaea73e6937974a9dbd325e2a48b3b, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 4dfaea73e6937974a9dbd325e2a48b3b, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 4dfaea73e6937974a9dbd325e2a48b3b, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 4dfaea73e6937974a9dbd325e2a48b3b, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 4dfaea73e6937974a9dbd325e2a48b3b, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 4dfaea73e6937974a9dbd325e2a48b3b, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 4dfaea73e6937974a9dbd325e2a48b3b, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 4dfaea73e6937974a9dbd325e2a48b3b, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 4dfaea73e6937974a9dbd325e2a48b3b, type: 3}
+      propertyPath: m_Name
+      value: TripwireTrap
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 4dfaea73e6937974a9dbd325e2a48b3b, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7887009244079572176}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 4dfaea73e6937974a9dbd325e2a48b3b, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 39645503734653192}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 4dfaea73e6937974a9dbd325e2a48b3b, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5986951078173585972}
+  m_SourcePrefab: {fileID: 100100000, guid: 4dfaea73e6937974a9dbd325e2a48b3b, type: 3}
+--- !u!1 &2135897143298568375 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 4dfaea73e6937974a9dbd325e2a48b3b, type: 3}
+  m_PrefabInstance: {fileID: 1253499276048731622}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &7887009244079572176
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2135897143298568375}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.2, y: 0.24, z: 1.84}
+  m_Center: {x: 0, y: 0.14, z: 0}
+--- !u!114 &39645503734653192
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2135897143298568375}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ca295500563f8154d96edbe5d7163959, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HangingCageTrap.TripwireTrigger
+  targetTrap: {fileID: 0}
+  dynamicRope: {fileID: 5986951078173585972}
+  requireSpecificTag: 0
+  requiredTag: Player
+  triggerLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  enableDebugHotkeys: 1
+  triggerOnLeftClick: 1
+  clickAnywhereToTrigger: 1
+  onTripwireSnapped:
+    m_PersistentCalls:
+      m_Calls: []
+--- !u!114 &5986951078173585972
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2135897143298568375}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 697ff8cf5334a8141bc58cfe854dfafb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HangingCageTrap.DynamicTripwireRope
+  frontAnchorLocal: {x: 0, y: 0.115, z: -0.92}
+  backAnchorLocal: {x: 0, y: 0.115, z: 0.92}
+  ropeMaterial: {fileID: 2100000, guid: 2d61cb49393776e4b9589ea984446f74, type: 2}
+  nodesPerHalf: 16
+  ropeRadius: 0.017
+  snapWhipStrength: 0.13
+  ropeGravity: 18
+  groundY: 0

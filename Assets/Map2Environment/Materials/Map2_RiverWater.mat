@@ -1,0 +1,79 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Map2_RiverWater
+  m_Shader: {fileID: 4800000, guid: bc9dd5d9019143b48b509e67024459bf, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _CurrentFoamMap:
+        m_Texture: {fileID: 2800000, guid: c2642b81b5ab07e498a039a1ff80c659, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _FlowMap:
+        m_Texture: {fileID: 2800000, guid: af3b53a784104e8448b9d9619d4002c3, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _WaveNormalMacro:
+        m_Texture: {fileID: 2800000, guid: c17a127a115f98b40bc2e8c5662ad1ae, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _WaveNormalMicro:
+        m_Texture: {fileID: 2800000, guid: cd63e881b4c47804c9bcccdd1d980bbd, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _Absorption: 7.8
+    - _BankSiltMix: 0.35
+    - _BankSmoothness: 0.51
+    - _CurrentStreakStrength: 0.14
+    - _FlowSpeed: 0.9
+    - _FlowStrength: 0.95
+    - _MacroNormalStrength: 0.62
+    - _MacroScale: 0.085
+    - _MacroTiling: 0.11
+    - _MicroNormalStrength: 0.38
+    - _MicroScale: 0.95
+    - _MicroTiling: 0.85
+    - _MidNormalStrength: 0.52
+    - _MidScale: 0.24
+    - _MidTiling: 0.28
+    - _ReflectionStrength: 0.9
+    - _RefractionStrength: 0.02
+    - _RippleScale: 0.45
+    - _RippleStrength: 0.28
+    - _ShoreFadeDepth: 0.09
+    - _ShoreFoamDepth: 0.2
+    - _ShoreFoamStrength: 0.22
+    - _Smoothness: 0.93
+    - _SunGlintStrength: 1.45
+    - _WaterClarity: 2.6
+    - _WaveHeight: 0.028
+    m_Colors:
+    - _BankSiltColor: {r: 0.08499997, g: 0.067999974, b: 0.045999974, a: 1}
+    - _CrestColor: {r: 0.032, g: 0.08799996, b: 0.12599996, a: 1}
+    - _DeepColor: {r: 0.007, g: 0.022, b: 0.036, a: 1}
+    - _FlowDir: {r: -0.2, g: 0, b: -0.98, a: 0}
+    - _FoamColor: {r: 0.62, g: 0.6, b: 0.54, a: 1}
+    - _MidColor: {r: 0.016, g: 0.044, b: 0.062, a: 1}
+    - _ShallowColor: {r: 0.088, g: 0.062, b: 0.038, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
